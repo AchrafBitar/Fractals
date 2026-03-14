@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --color-deep-blue: #0a0f1e;
+  --color-surface: #0f1729;
+  --color-surface-light: #162033;
+  --color-purple: #1a0a2e;
+  --color-purple-light: #2d1b4e;
+  --color-gold: #c9a84c;
+  --color-gold-light: #e0c878;
+  --color-gold-dim: #8a7433;
+  --color-accent-red: #8b2252;
+  --color-accent-teal: #1a6b5a;
+  --color-muted: #64748b;
+  --color-muted-light: #94a3b8;
+  --color-border: #1e293b;
+  --color-border-light: #334155;
+
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-display: 'Playfair Display', Georgia, serif;
+}
+
+/* Base styles */
+html {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border-light) var(--color-deep-blue);
+}
+
+::selection {
+  background-color: rgba(201, 168, 76, 0.3);
+  color: white;
+}
+
+/* Smooth scrolling */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Custom scrollbar for webkit */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-deep-blue);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border-light);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-muted);
+}
